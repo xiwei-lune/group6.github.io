@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>北京 · 冬 | 红墙白雪，铜锅烟火</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/css5.css" />
+</head>
+<body class="season-page" data-season="winter">
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-logo">冬</span><div class="brand-text"><strong>四季絮语</strong><span>BEIJING WINTER</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item"><i>壹</i><span>首页</span></a>
+        <a href="spring.html" class="nav-item"><i>春</i><span>春</span></a>
+        <a href="summer.html" class="nav-item"><i>夏</i><span>夏</span></a>
+        <a href="autumn.html" class="nav-item"><i>秋</i><span>秋</span></a>
+        <a href="winter.html" class="nav-item active"><i>冬</i><span>冬</span></a>
+      </nav>
+      <div class="nav-dots" aria-label="季节快捷切换">
+        <a href="spring.html" class="nav-dot dot-spring" title="春"></a>
+        <a href="summer.html" class="nav-dot dot-summer" title="夏"></a>
+        <a href="autumn.html" class="nav-dot dot-autumn" title="秋"></a>
+        <a href="winter.html" class="nav-dot dot-winter active" title="冬"></a>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索春/夏/秋/冬..." />
+        <button class="search-clear" id="searchClear" aria-label="清空" type="button">×</button>
+        <button id="searchBtn" aria-label="搜索按钮">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="season-hero" style="background-image:url('images/hero-winter.jpg')">
+      <div class="season-hero-overlay"></div>
+      <div class="particles-container" id="particles"></div>
+      <div class="container season-hero-body">
+        <p class="hero-eyebrow">WINTER · BEIJING</p>
+        <h1>北京<span class="dot">·</span>冬</h1>
+        <p>红墙白雪，胡同烟火与铜锅热气</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">WINTER GALLERY</span>
+          <h2 class="section-title">冬日图集 · 雪落红墙</h2>
+          <p class="section-sub">红墙雪、长城雪、铜锅、冰湖、冬夜、老城。</p>
+        </div>
+        <div class="gallery">
+          <figure class="reveal"><img src="images/winter-redwall-snow.jpg" alt="红墙雪"><figcaption>故宫 · 红墙白雪</figcaption><span class="gallery-note">雪后故宫，红墙白瓦最是经典</span></figure>
+          <figure class="reveal"><img src="images/winter-greatwall-snow.jpg" alt="雪长城"><figcaption>长城 · 山舞银蛇</figcaption><span class="gallery-note">雪后长城，气势磅礴</span></figure>
+          <figure class="reveal"><img src="images/winter-hotpot.jpg" alt="铜锅"><figcaption>胡同 · 铜锅热气</figcaption><span class="gallery-note">铜锅涮肉，冬天的暖意</span></figure>
+          <figure class="reveal"><img src="images/winter-lake.jpg" alt="冬雪"><figcaption>颐和园 · 雪落昆明湖</figcaption><span class="gallery-note">冰封湖面，雪覆长廊</span></figure>
+          <figure class="reveal"><img src="images/winter-ice.jpg" alt="冰湖"><figcaption>玉渊潭 · 冰湖暮色</figcaption><span class="gallery-note">冬日斜阳，冰面泛金光</span></figure>
+          <figure class="reveal"><img src="images/winter-city.jpg" alt="冬城"><figcaption>老北京 · 冬日烟火</figcaption><span class="gallery-note">胡同里糖葫芦与烤红薯的香气</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section checklist-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">WINTER CHECKLIST</span>
+          <h2 class="section-title">冬日风物打卡清单</h2>
+          <p class="section-sub">点击勾选，记录你的北京冬日足迹（自动保存）。</p>
+        </div>
+        <ul class="checklist reveal" data-checklist="winter">
+          <li><label><input type="checkbox" data-key="winter-1"> 雪后去故宫拍红墙白雪</label></li>
+          <li><label><input type="checkbox" data-key="winter-2"> 长城看一次雪景</label></li>
+          <li><label><input type="checkbox" data-key="winter-3"> 胡同吃一次铜锅涮肉</label></li>
+          <li><label><input type="checkbox" data-key="winter-4"> 颐和园看雪落昆明湖</label></li>
+          <li><label><input type="checkbox" data-key="winter-5"> 街边买一串糖葫芦</label></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="quote-banner season-quote">
+      <div class="quote-bg"></div>
+      <div class="particles-container quote-particles" id="quoteParticles"></div>
+      <div class="quote-overlay"></div>
+      <div class="container quote-content reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>冬日的北京，雪落无声，<br />红墙与白雪相映，铜锅的蒸汽里藏着最暖的烟火气。</blockquote>
+        <cite>—— 京城冬日手帖</cite>
+      </div>
+    </section>
+
+    <nav class="season-nav">
+      <div class="container season-nav-inner">
+        <a href="autumn.html" class="season-nav-link">← 上一季 · 秋</a>
+        <a href="index.html" class="season-nav-home">返回首页</a>
+        <a href="spring.html" class="season-nav-link">下一季 · 春 →</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><h3>四季絮语 · 北京冬</h3><p>红墙白雪，铜锅烟火。</p></div>
+      <div class="footer-col"><h5>四季篇章</h5><ul><li><a href="spring.html">春 · Spring</a></li><li><a href="summer.html">夏 · Summer</a></li><li><a href="autumn.html">秋 · Autumn</a></li><li><a href="winter.html">冬 · Winter</a></li></ul></div>
+      <div class="footer-col"><h5>探索导航</h5><ul><li><a href="index.html">首页</a></li><li><a href="index.html#landmarks">地标四季</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 四季絮语 · 北京冬日风物志</span></div>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/js5.js"></script>
+</body>
+</html>

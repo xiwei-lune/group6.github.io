@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>北京 · 秋 | 清朗金黄，银杏红叶</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/css4.css" />
+</head>
+<body class="season-page" data-season="autumn">
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-logo">秋</span><div class="brand-text"><strong>四季絮语</strong><span>BEIJING AUTUMN</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item"><i>壹</i><span>首页</span></a>
+        <a href="spring.html" class="nav-item"><i>春</i><span>春</span></a>
+        <a href="summer.html" class="nav-item"><i>夏</i><span>夏</span></a>
+        <a href="autumn.html" class="nav-item active"><i>秋</i><span>秋</span></a>
+        <a href="winter.html" class="nav-item"><i>冬</i><span>冬</span></a>
+      </nav>
+      <div class="nav-dots" aria-label="季节快捷切换">
+        <a href="spring.html" class="nav-dot dot-spring" title="春"></a>
+        <a href="summer.html" class="nav-dot dot-summer" title="夏"></a>
+        <a href="autumn.html" class="nav-dot dot-autumn active" title="秋"></a>
+        <a href="winter.html" class="nav-dot dot-winter" title="冬"></a>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索春/夏/秋/冬..." />
+        <button class="search-clear" id="searchClear" aria-label="清空" type="button">×</button>
+        <button id="searchBtn" aria-label="搜索按钮">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="season-hero" style="background-image:url('images/hero-autumn.jpg')">
+      <div class="season-hero-overlay"></div>
+      <div class="particles-container" id="particles"></div>
+      <div class="container season-hero-body">
+        <p class="hero-eyebrow">AUTUMN · BEIJING</p>
+        <h1>北京<span class="dot">·</span>秋</h1>
+        <p>清朗金黄，钓鱼台银杏与香山红叶</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">AUTUMN GALLERY</span>
+          <h2 class="section-title">秋日图集 · 银杏红叶</h2>
+          <p class="section-sub">银杏大道、漫山红叶、秋宫金瓦、秋空长天。</p>
+        </div>
+        <div class="gallery">
+          <figure class="reveal"><img src="images/autumn-ginkgo.jpg" alt="银杏"><figcaption>钓鱼台 · 银杏大道</figcaption><span class="gallery-note">十月下旬，银杏铺成金色长廊</span></figure>
+          <figure class="reveal"><img src="images/autumn-maple.jpg" alt="红叶"><figcaption>香山 · 红叶漫山</figcaption><span class="gallery-note">霜降前后，黄栌漫山红遍</span></figure>
+          <figure class="reveal"><img src="images/autumn-palace.jpg" alt="秋宫"><figcaption>故宫 · 金瓦秋光</figcaption><span class="gallery-note">秋阳照琉璃瓦，金碧辉煌</span></figure>
+          <figure class="reveal"><img src="images/autumn-lotus.jpg" alt="秋柳"><figcaption>什刹海 · 秋柳残荷</figcaption><span class="gallery-note">残荷听雨，老城秋意最深处</span></figure>
+          <figure class="reveal"><img src="images/autumn-sky.jpg" alt="秋空"><figcaption>奥森 · 秋日长空</figcaption><span class="gallery-note">天高云淡，北京最舒服的季节</span></figure>
+          <figure class="reveal"><img src="images/autumn-lake.jpg" alt="秋韵"><figcaption>颐和园 · 西堤秋韵</figcaption><span class="gallery-note">湖光倒映秋色，宁静悠远</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section checklist-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">AUTUMN CHECKLIST</span>
+          <h2 class="section-title">秋日风物打卡清单</h2>
+          <p class="section-sub">点击勾选，记录你的北京秋日足迹（自动保存）。</p>
+        </div>
+        <ul class="checklist reveal" data-checklist="autumn">
+          <li><label><input type="checkbox" data-key="autumn-1"> 钓鱼台银杏大道走一遍</label></li>
+          <li><label><input type="checkbox" data-key="autumn-2"> 香山看一次红叶</label></li>
+          <li><label><input type="checkbox" data-key="autumn-3"> 故宫拍一张金瓦秋光</label></li>
+          <li><label><input type="checkbox" data-key="autumn-4"> 什刹海看残荷听秋风</label></li>
+          <li><label><input type="checkbox" data-key="autumn-5"> 奥森看一次秋日长空</label></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="quote-banner season-quote">
+      <div class="quote-bg"></div>
+      <div class="particles-container quote-particles" id="quoteParticles"></div>
+      <div class="quote-overlay"></div>
+      <div class="container quote-content reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>秋天的北京，天高云淡，<br />金黄的银杏与朱红的宫墙，构成一幅浓烈的油画。</blockquote>
+        <cite>—— 京城秋日手帖</cite>
+      </div>
+    </section>
+
+    <nav class="season-nav">
+      <div class="container season-nav-inner">
+        <a href="summer.html" class="season-nav-link">← 上一季 · 夏</a>
+        <a href="index.html" class="season-nav-home">返回首页</a>
+        <a href="winter.html" class="season-nav-link">下一季 · 冬 →</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><h3>四季絮语 · 北京秋</h3><p>清朗金黄，银杏红叶。</p></div>
+      <div class="footer-col"><h5>四季篇章</h5><ul><li><a href="spring.html">春 · Spring</a></li><li><a href="summer.html">夏 · Summer</a></li><li><a href="autumn.html">秋 · Autumn</a></li><li><a href="winter.html">冬 · Winter</a></li></ul></div>
+      <div class="footer-col"><h5>探索导航</h5><ul><li><a href="index.html">首页</a></li><li><a href="index.html#landmarks">地标四季</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 四季絮语 · 北京秋日风物志</span></div>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/js4.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>北京 · 夏 | 浓荫荷风，蝉鸣晚风</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/css3.css" />
+</head>
+<body class="season-page" data-season="summer">
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-logo">夏</span><div class="brand-text"><strong>四季絮语</strong><span>BEIJING SUMMER</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item"><i>壹</i><span>首页</span></a>
+        <a href="spring.html" class="nav-item"><i>春</i><span>春</span></a>
+        <a href="summer.html" class="nav-item active"><i>夏</i><span>夏</span></a>
+        <a href="autumn.html" class="nav-item"><i>秋</i><span>秋</span></a>
+        <a href="winter.html" class="nav-item"><i>冬</i><span>冬</span></a>
+      </nav>
+      <div class="nav-dots" aria-label="季节快捷切换">
+        <a href="spring.html" class="nav-dot dot-spring" title="春"></a>
+        <a href="summer.html" class="nav-dot dot-summer active" title="夏"></a>
+        <a href="autumn.html" class="nav-dot dot-autumn" title="秋"></a>
+        <a href="winter.html" class="nav-dot dot-winter" title="冬"></a>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索春/夏/秋/冬..." />
+        <button class="search-clear" id="searchClear" aria-label="清空" type="button">×</button>
+        <button id="searchBtn" aria-label="搜索按钮">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="season-hero" style="background-image:url('images/hero-summer.jpg')">
+      <div class="season-hero-overlay"></div>
+      <div class="particles-container" id="particles"></div>
+      <div class="container season-hero-body">
+        <p class="hero-eyebrow">SUMMER · BEIJING</p>
+        <h1>北京<span class="dot">·</span>夏</h1>
+        <p>浓荫荷风，什刹海泛舟与蝉鸣晚风</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SUMMER GALLERY</span>
+          <h2 class="section-title">夏日图集 · 荷风泛舟</h2>
+          <p class="section-sub">荷塘、绿荫、湖光、夏夜烟火、晚风、泛舟。</p>
+        </div>
+        <div class="gallery">
+          <figure class="reveal"><img src="images/summer-lotus.jpg" alt="荷风"><figcaption>荷塘 · 风送清香</figcaption><span class="gallery-note">北海与圆明园的荷，六月最盛</span></figure>
+          <figure class="reveal"><img src="images/summer-palace-shade.jpg" alt="夏荫"><figcaption>故宫 · 浓荫夏长</figcaption><span class="gallery-note">宫墙下槐荫，是北京夏天的影子</span></figure>
+          <figure class="reveal"><img src="images/summer-boat.jpg" alt="泛舟"><figcaption>什刹海 · 泛舟听风</figcaption><span class="gallery-note">傍晚租船，看银锭桥晚霞</span></figure>
+          <figure class="reveal"><img src="images/summer-lake.jpg" alt="湖光"><figcaption>颐和园 · 昆明湖夏色</figcaption><span class="gallery-note">十七孔桥边，湖风送凉</span></figure>
+          <figure class="reveal"><img src="images/summer-dusk.jpg" alt="夏夜"><figcaption>奥森 · 夏夜晚风</figcaption><span class="gallery-note">日落之后，跑步与散步的人最多</span></figure>
+          <figure class="reveal"><img src="images/summer-night.jpg" alt="夜宴"><figcaption>胡同 · 夏夜烟火</figcaption><span class="gallery-note">露天小桌、冰啤酒与烤串</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section checklist-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SUMMER CHECKLIST</span>
+          <h2 class="section-title">夏日风物打卡清单</h2>
+          <p class="section-sub">点击勾选，记录你的北京夏日足迹（自动保存）。</p>
+        </div>
+        <ul class="checklist reveal" data-checklist="summer">
+          <li><label><input type="checkbox" data-key="summer-1"> 北海公园看一次荷花</label></li>
+          <li><label><input type="checkbox" data-key="summer-2"> 什刹海傍晚泛舟</label></li>
+          <li><label><input type="checkbox" data-key="summer-3"> 故宫里走一段槐荫路</label></li>
+          <li><label><input type="checkbox" data-key="summer-4"> 胡同吃一次夏夜烤串</label></li>
+          <li><label><input type="checkbox" data-key="summer-5"> 奥森看一次夏夜晚霞</label></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="quote-banner season-quote">
+      <div class="quote-bg"></div>
+      <div class="particles-container quote-particles" id="quoteParticles"></div>
+      <div class="quote-overlay"></div>
+      <div class="container quote-content reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>夏日的北京，是槐花落满胡同的香气，<br />是什刹海傍晚的桨声灯影。</blockquote>
+        <cite>—— 京城夏日手帖</cite>
+      </div>
+    </section>
+
+    <nav class="season-nav">
+      <div class="container season-nav-inner">
+        <a href="spring.html" class="season-nav-link">← 上一季 · 春</a>
+        <a href="index.html" class="season-nav-home">返回首页</a>
+        <a href="autumn.html" class="season-nav-link">下一季 · 秋 →</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><h3>四季絮语 · 北京夏</h3><p>浓荫荷风，蝉鸣晚风。</p></div>
+      <div class="footer-col"><h5>四季篇章</h5><ul><li><a href="spring.html">春 · Spring</a></li><li><a href="summer.html">夏 · Summer</a></li><li><a href="autumn.html">秋 · Autumn</a></li><li><a href="winter.html">冬 · Winter</a></li></ul></div>
+      <div class="footer-col"><h5>探索导航</h5><ul><li><a href="index.html">首页</a></li><li><a href="index.html#landmarks">地标四季</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 四季絮语 · 北京夏日风物志</span></div>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/js3.js"></script>
+</body>
+</html>

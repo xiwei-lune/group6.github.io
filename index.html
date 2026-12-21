@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>四季絮语 · 北京四季 | 春夏秋冬，古都风物</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/css1.css" />
+</head>
+<body class="home-page" data-season="home">
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">季</span>
+        <div class="brand-text"><strong>四季絮语</strong><span>BEIJING FOUR SEASONS</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item active"><i>壹</i><span>首页</span></a>
+        <a href="spring.html" class="nav-item"><i>春</i><span>春</span></a>
+        <a href="summer.html" class="nav-item"><i>夏</i><span>夏</span></a>
+        <a href="autumn.html" class="nav-item"><i>秋</i><span>秋</span></a>
+        <a href="winter.html" class="nav-item"><i>冬</i><span>冬</span></a>
+      </nav>
+      <div class="nav-dots" aria-label="季节快捷切换">
+        <a href="spring.html" class="nav-dot dot-spring" title="春"></a>
+        <a href="summer.html" class="nav-dot dot-summer" title="夏"></a>
+        <a href="autumn.html" class="nav-dot dot-autumn" title="秋"></a>
+        <a href="winter.html" class="nav-dot dot-winter" title="冬"></a>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索春/夏/秋/冬/玉兰..." aria-label="搜索" />
+        <button class="search-clear" id="searchClear" aria-label="清空" type="button">×</button>
+        <button id="searchBtn" aria-label="搜索按钮">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide" style="background-image:url('images/hero-spring.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-summer.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-autumn.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-winter.jpg')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="particles-container" id="particles"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">BEIJING · FOUR SEASONS</p>
+        <h1 class="hero-title">北京<span class="dot">·</span>四季</h1>
+        <p class="hero-subtitle" id="heroSubtitle">春有玉兰 · 夏有荷风 · 秋有银杏 · 冬有白雪</p>
+        <p class="hero-desc">
+          从春日的温柔，到夏夜的蝉鸣；从秋日的金黄，到冬日的静谧。<br />
+          点击下方四季卡片，进入属于北京每一季的独立风物志。
+        </p>
+        <div class="hero-actions">
+          <a href="#seasonsPortal" class="btn btn-primary">探索四季</a>
+          <a href="#seasonCompare" class="btn btn-ghost">四季对照</a>
+        </div>
+      </div>
+      <div class="scroll-hint"><span>向下探索</span><div class="scroll-line"></div></div>
+    </section>
+
+    <section class="stats-section" id="stats">
+      <div class="container">
+        <div class="stats-card">
+          <div class="stat-item"><div class="stat-num"><span class="counter" data-target="600">0</span><small>年</small></div><p class="stat-label">紫禁城四季</p></div>
+          <div class="stat-item"><div class="stat-num"><span class="counter" data-target="1000">0</span><small>+</small></div><p class="stat-label">胡同风物漫步</p></div>
+          <div class="stat-item"><div class="stat-num"><span class="counter" data-target="4">0</span><small>季</small></div><p class="stat-label">时光流转记忆</p></div>
+          <div class="stat-item"><div class="stat-num"><span class="counter" data-target="24">0</span><small>景</small></div><p class="stat-label">京城四季风物</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="today-section">
+      <div class="container">
+        <div class="today-card reveal">
+          <div class="today-left">
+            <span class="today-label">今日北京 · 实时氛围</span>
+            <h3 id="todayTitle">正在读取京城时辰...</h3>
+            <p id="todayDesc">稍等片刻，为您推荐此刻最合适的去处。</p>
+          </div>
+          <div class="today-right">
+            <div class="today-clock" id="todayClock">--:--</div>
+            <div class="today-season-tag" id="todaySeasonTag">四季</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seasonsPortal">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / FOUR SEASONS</span>
+          <h2 class="section-title">四时流转 · 进入独立季节页面</h2>
+          <p class="section-sub">每一季都有独立的 HTML 页面与六张以上图集，点击卡片即可跳转。</p>
+        </div>
+        <div class="seasons-portal">
+          <a href="spring.html" class="portal-card reveal">
+            <div class="portal-bg"><img src="images/spring-magnolia.jpg" alt="春·玉兰宫墙" /></div>
+            <div class="portal-overlay"></div>
+            <div class="portal-content">
+              <div class="portal-char">春</div>
+              <h3>北京 · 春</h3>
+              <p>玉兰初绽，碧柳拂墙，红墙下的第一抹温柔</p>
+              <span class="portal-arrow">进入春日 →</span>
+            </div>
+          </a>
+          <a href="summer.html" class="portal-card reveal">
+            <div class="portal-bg"><img src="images/summer-lotus.jpg" alt="夏·荷风" /></div>
+            <div class="portal-overlay"></div>
+            <div class="portal-content">
+              <div class="portal-char">夏</div>
+              <h3>北京 · 夏</h3>
+              <p>浓荫荷风，什刹海泛舟与蝉鸣晚风</p>
+              <span class="portal-arrow">进入夏日 →</span>
+            </div>
+          </a>
+          <a href="autumn.html" class="portal-card reveal">
+            <div class="portal-bg"><img src="images/autumn-ginkgo.jpg" alt="秋·银杏" /></div>
+            <div class="portal-overlay"></div>
+            <div class="portal-content">
+              <div class="portal-char">秋</div>
+              <h3>北京 · 秋</h3>
+              <p>清朗金黄，钓鱼台银杏与香山红叶</p>
+              <span class="portal-arrow">进入秋日 →</span>
+            </div>
+          </a>
+          <a href="winter.html" class="portal-card reveal">
+            <div class="portal-bg"><img src="images/winter-redwall-snow.jpg" alt="冬·红墙雪" /></div>
+            <div class="portal-overlay"></div>
+            <div class="portal-content">
+              <div class="portal-char">冬</div>
+              <h3>北京 · 冬</h3>
+              <p>红墙白雪，胡同烟火与铜锅热气</p>
+              <span class="portal-arrow">进入冬日 →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seasonCompare">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / COMPARE</span>
+          <h2 class="section-title">四季对照 · 一眼看懂北京</h2>
+          <p class="section-sub">赏花、游玩、美食、氛围，四时各有所长。</p>
+        </div>
+        <div class="compare-grid reveal">
+          <div class="compare-card">
+            <span class="compare-char">春</span>
+            <h4>赏花 · 踏青</h4>
+            <ul><li>玉兰 · 樱花 · 海棠</li><li>颐和园西堤 · 玉渊潭</li><li>春饼 · 明前茶</li></ul>
+          </div>
+          <div class="compare-card">
+            <span class="compare-char">夏</span>
+            <h4>泛舟 · 纳凉</h4>
+            <ul><li>北海荷花 · 什刹海</li><li>奥森夜风 · 胡同冰棍</li><li>夏夜烟火 · 铜锅涮肉</li></ul>
+          </div>
+          <div class="compare-card">
+            <span class="compare-char">秋</span>
+            <h4>银杏 · 红叶</h4>
+            <ul><li>钓鱼台银杏大道</li><li>香山红叶 · 故宫金瓦</li><li>秋高气爽 · 长空万里</li></ul>
+          </div>
+          <div class="compare-card">
+            <span class="compare-char">冬</span>
+            <h4>雪景 · 烟火</h4>
+            <ul><li>故宫红墙白雪</li><li>长城雪景 · 冰湖</li><li>铜锅涮肉 · 糖葫芦</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section facts-section" id="factsSection">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / FUN FACTS</span>
+          <h2 class="section-title">北京四季冷知识</h2>
+          <p class="section-sub">图文一一对应，点击切换立即响应，悬停可暂停自动轮播。</p>
+        </div>
+        <div class="facts-card reveal" id="factsCard">
+          <div class="facts-content">
+            <div class="facts-meta">
+              <span class="facts-num" id="factNum">01</span>
+              <span class="facts-season-tag" id="factSeasonTag">春 · 樱花</span>
+            </div>
+            <p class="facts-text" id="factText">玉渊潭的樱花三月下旬至四月盛开，湖畔如云似雪，是北京春天最盛大的花事之一。</p>
+            <div class="facts-actions">
+              <button class="fact-btn" id="factPrev" type="button">← 上一条</button>
+              <button class="fact-btn" id="factNext" type="button">下一条 →</button>
+              <div class="facts-dots" id="factDots" aria-label="冷知识指示器"></div>
+            </div>
+          </div>
+          <div class="facts-visual" id="factsVisual">
+            <img id="factImgA" class="fact-img active" src="images/cherry-blossom.jpg" alt="玉渊潭樱花" />
+            <img id="factImgB" class="fact-img" src="" alt="" />
+            <span class="fact-visual-badge" id="factVisualBadge">北京 · 春 · 玉渊潭樱花</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section landmarks" id="landmarks">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / LANDMARKS</span>
+          <h2 class="section-title">地标四季 · 皇城气象</h2>
+          <p class="section-sub">故宫、长城、颐和园、什刹海，四季皆是风景。</p>
+        </div>
+        <div class="bento-grid">
+          <article class="bento-card card-large reveal">
+            <img src="images/landmark-gugong.jpg" alt="故宫四季" />
+            <div class="card-gradient"></div>
+            <div class="card-content"><span class="pill-badge">故宫博物院</span><h3>故宫 · 四季</h3><p>红墙白玉兰、夏绿荫、秋金叶、冬白雪，六百年光阴流转。</p></div>
+          </article>
+          <article class="bento-card card-tall reveal">
+            <img src="images/landmark-changcheng.jpg" alt="长城" />
+            <div class="card-gradient"></div>
+            <div class="card-content"><span class="pill-badge">八达岭</span><h3>长城 · 山色</h3><p>春桃花、夏翠绿、秋红叶、冬雪覆，蜿蜒万里。</p></div>
+          </article>
+          <div class="bento-right-stack">
+            <article class="bento-card card-small reveal">
+              <img src="images/landmark-yuyuantan.jpg" alt="玉渊潭" />
+              <div class="card-gradient"></div>
+              <div class="card-content"><span class="pill-badge">玉渊潭</span><h3>樱落湖波</h3><p>春樱、夏荷、秋叶、冬雪，四季皆景。</p></div>
+            </article>
+            <article class="bento-card card-small reveal">
+              <img src="images/landmark-yiheyuan.jpg" alt="颐和园" />
+              <div class="card-gradient"></div>
+              <div class="card-content"><span class="pill-badge">颐和园</span><h3>西堤烟柳</h3><p>嫩柳拂昆明湖，四季皆有江南意韵。</p></div>
+            </article>
+          </div>
+          <article class="bento-card card-wide reveal">
+            <img src="images/landmark-shichahai.jpg" alt="什刹海" />
+            <div class="card-gradient"></div>
+            <div class="card-content"><span class="pill-badge">什刹海</span><h3>什刹海 · 四季</h3><p>泛舟、滑冰、赏柳、品茶，老城四季风情。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-banner" id="quote">
+      <div class="quote-bg"></div>
+      <div class="quote-overlay"></div>
+      <div class="container quote-content reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>一入四季，北京便成了燕京；<br />春红、夏绿、秋黄、冬白，皆鲜活了起来。</blockquote>
+        <cite>—— 寻季记 · 皇城四季手帖</cite>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><h3>四季絮语 · 北京四季</h3><p>记录属于北京四季的每一帧风物与诗意。</p></div>
+      <div class="footer-col"><h5>四季篇章</h5><ul><li><a href="spring.html">春 · Spring</a></li><li><a href="summer.html">夏 · Summer</a></li><li><a href="autumn.html">秋 · Autumn</a></li><li><a href="winter.html">冬 · Winter</a></li></ul></div>
+      <div class="footer-col"><h5>探索导航</h5><ul><li><a href="index.html">首页</a></li><li><a href="#seasonsPortal">四季入口</a></li><li><a href="#landmarks">地标四季</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 四季絮语 Four Seasons · 北京四季风物志</span></div>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/js1.js"></script>
+</body>
+</html>

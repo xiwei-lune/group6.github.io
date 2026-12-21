@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>北京 · 春 | 玉兰初绽，碧柳拂墙</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/css2.css" />
+</head>
+<body class="season-page" data-season="spring">
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-logo">春</span><div class="brand-text"><strong>四季絮语</strong><span>BEIJING SPRING</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item"><i>壹</i><span>首页</span></a>
+        <a href="spring.html" class="nav-item active"><i>春</i><span>春</span></a>
+        <a href="summer.html" class="nav-item"><i>夏</i><span>夏</span></a>
+        <a href="autumn.html" class="nav-item"><i>秋</i><span>秋</span></a>
+        <a href="winter.html" class="nav-item"><i>冬</i><span>冬</span></a>
+      </nav>
+      <div class="nav-dots" aria-label="季节快捷切换">
+        <a href="spring.html" class="nav-dot dot-spring active" title="春"></a>
+        <a href="summer.html" class="nav-dot dot-summer" title="夏"></a>
+        <a href="autumn.html" class="nav-dot dot-autumn" title="秋"></a>
+        <a href="winter.html" class="nav-dot dot-winter" title="冬"></a>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索春/夏/秋/冬..." />
+        <button class="search-clear" id="searchClear" aria-label="清空" type="button">×</button>
+        <button id="searchBtn" aria-label="搜索按钮">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="season-hero" style="background-image:url('images/spring-magnolia.jpg')">
+      <div class="season-hero-overlay"></div>
+      <div class="particles-container" id="particles"></div>
+      <div class="container season-hero-body">
+        <p class="hero-eyebrow">SPRING · BEIJING</p>
+        <h1>北京<span class="dot">·</span>春</h1>
+        <p>玉兰初绽，碧柳拂墙，一座苏醒与温柔</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SPRING GALLERY</span>
+          <h2 class="section-title">春日图集 · 皇城花开</h2>
+          <p class="section-sub">宫墙玉兰、樱花、烟柳、胡同春味、纸鸢、春水。</p>
+        </div>
+        <div class="gallery">
+          <figure class="reveal"><img src="images/spring-magnolia.jpg" alt="宫墙玉兰"><figcaption>宫墙 · 白玉兰</figcaption><span class="gallery-note">玉兰先花后叶，红墙下最显清雅</span></figure>
+          <figure class="reveal"><img src="images/spring-cherry.jpg" alt="樱花"><figcaption>玉渊潭 · 樱花如云</figcaption><span class="gallery-note">三月下旬至四月，湖畔樱吹雪</span></figure>
+          <figure class="reveal"><img src="images/spring-willow.jpg" alt="烟柳"><figcaption>颐和园 · 西堤烟柳</figcaption><span class="gallery-note">柳芽初绿，昆明湖畔春意最浓</span></figure>
+          <figure class="reveal"><img src="images/spring-water.jpg" alt="春水"><figcaption>什刹海 · 春水初生</figcaption><span class="gallery-note">银锭桥边，柳丝轻拂水面</span></figure>
+          <figure class="reveal"><img src="images/spring-kite.jpg" alt="春草"><figcaption>奥森 · 纸鸢春风</figcaption><span class="gallery-note">春风起时，沙燕风筝飞满天</span></figure>
+          <figure class="reveal"><img src="images/spring-pancake.jpg" alt="春饼"><figcaption>胡同 · 春饼咬春</figcaption><span class="gallery-note">薄饼卷春蔬，老北京咬春仪式</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section checklist-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SPRING CHECKLIST</span>
+          <h2 class="section-title">春日风物打卡清单</h2>
+          <p class="section-sub">点击勾选，记录你的北京春日足迹（自动保存）。</p>
+        </div>
+        <ul class="checklist reveal" data-checklist="spring">
+          <li><label><input type="checkbox" data-key="spring-1"> 去故宫看一次红墙白玉兰</label></li>
+          <li><label><input type="checkbox" data-key="spring-2"> 玉渊潭赏樱并拍一张湖景</label></li>
+          <li><label><input type="checkbox" data-key="spring-3"> 颐和园西堤走一段烟柳长堤</label></li>
+          <li><label><input type="checkbox" data-key="spring-4"> 胡同里吃一次春饼</label></li>
+          <li><label><input type="checkbox" data-key="spring-5"> 奥森放一次风筝</label></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="quote-banner season-quote">
+      <div class="quote-bg"></div>
+      <div class="particles-container quote-particles" id="quoteParticles"></div>
+      <div class="quote-overlay"></div>
+      <div class="container quote-content reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>一入春，北京就成了燕京；<br />红墙、白塔、碧柳与暖阳，都鲜活了起来。</blockquote>
+        <cite>—— 皇城春日手帖</cite>
+      </div>
+    </section>
+
+    <nav class="season-nav">
+      <div class="container season-nav-inner">
+        <a href="winter.html" class="season-nav-link">← 上一季 · 冬</a>
+        <a href="index.html" class="season-nav-home">返回首页</a>
+        <a href="summer.html" class="season-nav-link">下一季 · 夏 →</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><h3>四季絮语 · 北京春</h3><p>玉兰初绽，碧柳拂墙。</p></div>
+      <div class="footer-col"><h5>四季篇章</h5><ul><li><a href="spring.html">春 · Spring</a></li><li><a href="summer.html">夏 · Summer</a></li><li><a href="autumn.html">秋 · Autumn</a></li><li><a href="winter.html">冬 · Winter</a></li></ul></div>
+      <div class="footer-col"><h5>探索导航</h5><ul><li><a href="index.html">首页</a></li><li><a href="index.html#landmarks">地标四季</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 四季絮语 · 北京春日风物志</span></div>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/js2.js"></script>
+</body>
+</html>
